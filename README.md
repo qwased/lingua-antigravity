@@ -12,7 +12,7 @@
   <a href="https://github.com/neavo/LinguaGacha"><img src="https://img.shields.io/badge/Ported%20From-LinguaGacha-FF69B4.svg" alt="Ported From LinguaGacha"></a>
   <a href="https://antigravity.google"><img src="https://img.shields.io/badge/Antigravity-2.0%20Native-blue.svg" alt="Antigravity 2.0 Native"></a>
   <a href="https://www.python.org/"><img src="https://img.shields.io/badge/Toolkit-Python%203.10+-3776AB.svg" alt="Python 3.10+"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-yellow.svg" alt="MIT License"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MITNC--1.0-red.svg" alt="MITNC-1.0 License"></a>
 </p>
 
 ---
@@ -94,7 +94,7 @@ LinguaGacha 在虚构故事翻译、露骨/负面内容忠实保持、术语消�
 ```text
 lingua-Antigravity/
 ├── README.md                      # 项目说明文档 (Antigravity 2.0 原生架构)
-├── LICENSE                        # MIT 开源许可证
+├── LICENSE                        # MITNC-1.0 许可证
 ├── plugin.json                    # Antigravity 插件配置
 ├── gemini-extension.json          # 插件扩展配置
 ├── rules/                         # Antigravity 全局规则与行为契约
@@ -151,5 +151,5 @@ lingua-Antigravity/
 
 ## 📄 开源许可证 (License)
 
-本项目采用 [MIT License](LICENSE) 开源许可证。
+本项目采用 [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) 开源许可证。
 上游项目 [LinguaGacha](https://github.com/neavo/LinguaGacha) 遵循其自身开源许可证。
